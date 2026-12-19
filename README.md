@@ -1,12 +1,12 @@
 # AI Gmail Customer Support Automation
 
-An n8n workflow that uses Gmail and Google Gemini to read incoming support emails, classify them, and prepare reply **drafts** for human review.
+Triage incoming support mail in n8n. Gemini classifies requests and helps prepare Gmail drafts. A person decides what to send. Messages flagged for human review skip automatic drafting.
 
-The workflow checks unread Gmail messages, filters out unwanted senders, classifies each inquiry by category, priority, and language, and generates a professional reply. It never sends anything automatically: every reply is saved as a Gmail Draft so a person stays in control of outgoing communication.
+[Workflow JSON](gmail-customer-support.json) · [Examples](#examples) · [Setup](#installation-and-setup) · [Known limits](#security-and-reliability)
 
-The goal is to reduce repetitive customer support work without removing human oversight.
+![n8n workflow for filtering Gmail messages, classifying support requests and preparing drafts](workflow-overview.png)
 
----
+**Before testing** — Use a test mailbox and fetch one message at a time. The label and read actions can target the first message in a multi-message batch.
 
 ## Table of Contents
 
@@ -16,7 +16,7 @@ The goal is to reduce repetitive customer support work without removing human ov
 - [Examples](#examples)
 - [Security and Reliability](#security-and-reliability)
 - [Installation and Setup](#installation-and-setup)
-- [Suggested Project Structure](#suggested-project-structure)
+- [Repository files](#repository-files)
 - [Future Improvements](#future-improvements)
 - [Conclusion](#conclusion)
 
@@ -247,26 +247,9 @@ This project is a portfolio demonstration and is not presented as production-rea
 
 ---
 
-## Suggested Project Structure
+## Repository files
 
-These are suggested files and folders, not a claim that they already exist.
-
-```text
-AI-Gmail-Customer-Support-Automation/
-│
-├── README.md
-├── workflow/
-│   └── gmail-customer-support.json
-│
-├── screenshots/
-│   ├── workflow-overview.png
-│   ├── ai-classification.png
-│   └── gmail-draft.png
-│
-└── LICENSE
-```
-
----
+The [workflow export](gmail-customer-support.json) is at the repository root. See the [editor overview](workflow-overview.png), [classification example](ai-classification.png) and [draft example](gmail-draft.png).
 
 ## Future Improvements
 
