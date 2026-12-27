@@ -16,13 +16,7 @@
         -1984
       ],
       "id": "03a4a312-f649-48a5-82ce-63183710e704",
-      "name": "Get many messages",
-      "webhookId": "2c7c0085-6d59-491d-b3eb-ee03689987b3",
-      "credentials": {
-        "gmailOAuth2": {
-          "name": "Gmail account"
-        }
-      }
+      "name": "Get many messages"
     },
     {
       "parameters": {
@@ -38,13 +32,7 @@
         -896
       ],
       "id": "ec36d346-f968-4aaf-b539-998ed8aa9fd7",
-      "name": "Get a message",
-      "webhookId": "b07e5ba5-4e38-4edf-94dd-c002032cc930",
-      "credentials": {
-        "gmailOAuth2": {
-          "name": "Gmail account"
-        }
-      }
+      "name": "Get a message"
     },
     {
       "parameters": {
@@ -270,19 +258,14 @@
         -1728
       ],
       "id": "532fe9b5-69c1-436b-9a39-6d8561968b36",
-      "name": "Create Gmail Draft",
-      "credentials": {
-        "googleOAuth2Api": {
-          "name": "Google account"
-        }
-      }
+      "name": "Create Gmail Draft"
     },
     {
       "parameters": {
         "operation": "addLabels",
         "messageId": "={{ $('Get a message').first().json.id }}\n",
         "labelIds": [
-          "Label_8768575562593637579"
+          "YOUR_AI_DRAFT_LABEL_ID"
         ]
       },
       "type": "n8n-nodes-base.gmail",
@@ -292,13 +275,7 @@
         -1312
       ],
       "id": "257e1440-2e3e-4317-a1b6-967aea944ff9",
-      "name": "Add AI Draft Label",
-      "webhookId": "fc5a7265-0820-48c2-b62c-3257d7b3c554",
-      "credentials": {
-        "gmailOAuth2": {
-          "name": "Gmail account"
-        }
-      }
+      "name": "Add AI Draft Label"
     },
     {
       "parameters": {
@@ -312,13 +289,7 @@
         -1040
       ],
       "id": "6377ef09-e14a-4a95-a84c-f1348000c3ab",
-      "name": "Mark Email as Read",
-      "webhookId": "12edc216-c66d-48bf-8bf4-59608460f6ba",
-      "credentials": {
-        "gmailOAuth2": {
-          "name": "Gmail account"
-        }
-      }
+      "name": "Mark Email as Read"
     },
     {
       "parameters": {
@@ -347,12 +318,7 @@
         -1312
       ],
       "id": "95ba0530-7d56-4641-ad58-b9b4b7f7a875",
-      "name": "Gemini AI Classification",
-      "credentials": {
-        "googlePalmApi": {
-          "name": "Google Gemini(PaLM) Api account"
-        }
-      }
+      "name": "Gemini AI Classification"
     },
     {
       "parameters": {
@@ -380,12 +346,7 @@
         -1600
       ],
       "id": "00161f23-1754-41c8-a147-17d0354ac58c",
-      "name": "AI Reply Generator",
-      "credentials": {
-        "googlePalmApi": {
-          "name": "Google Gemini(PaLM) Api account"
-        }
-      }
+      "name": "AI Reply Generator"
     },
     {
       "parameters": {
@@ -603,11 +564,7 @@
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "versionId": "c886e315-e6b6-4a21-9ee6-73834c4410f5",
-  "meta": {
-    "templateCredsSetupCompleted": true
-  },
   "nodeGroups": [],
-  "id": "Lmtk0ezf9b2hdZTR",
-  "tags": []
+  "tags": [],
+  "id": "PortfolioInbox01"
 }

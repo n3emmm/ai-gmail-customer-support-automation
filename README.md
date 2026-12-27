@@ -1,12 +1,16 @@
 # AI Gmail Customer Support Automation
 
-Triage incoming support mail in n8n. Gemini classifies requests and helps prepare Gmail drafts. A person decides what to send. Messages flagged for human review skip automatic drafting.
-
-[Workflow JSON](gmail-customer-support.json) · [Examples](#examples) · [Setup](#installation-and-setup) · [Known limits](#security-and-reliability)
+Support requests can be buried in a busy inbox. This n8n demo classifies mail and prepares Gmail drafts for a person to review. Ambiguous cases skip drafting.
 
 ![n8n workflow for filtering Gmail messages, classifying support requests and preparing drafts](workflow-overview.png)
 
-**Before testing** — Use a test mailbox and fetch one message at a time. The label and read actions can target the first message in a multi-message batch.
+## Quick start
+
+Import [the workflow](gmail-customer-support.json) in an isolated instance. Configure a test mailbox, Gemini and a test label. Use one synthetic message at a time. [Setup](#installation-and-setup)
+
+## Verification scope
+
+Imported into an isolated n8n 2.20.0 profile and exported again with the same node names and connections. The workflow stayed inactive. Checked the inactive graph. No live Gmail or Gemini run. **Batch limitation:** label and read actions may target the first message. Keep the fetch limit at one.
 
 ## Table of Contents
 
